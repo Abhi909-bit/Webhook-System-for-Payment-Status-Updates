@@ -29,7 +29,7 @@ def is_valid_signature(raw_payload, signature_header):
         hashlib.sha256
     ).hexdigest()
 
-    return hmac.compare_digest(expected, signature)
+    return hmac.compare_digest(expected, signature_header)
 
 
 def parse_webhook_payload(data):
